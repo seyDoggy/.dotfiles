@@ -1,0 +1,7 @@
+# Include system defaults when present (e.g., Ubuntu/WSL2)
+$include /etc/inputrc
+
+# Case-insensitive Readline/Bash completion
+set completion-ignore-case on
+set completion-map-case on
+set show-all-if-ambiguous on

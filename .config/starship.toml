@@ -1,0 +1,44 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+format = """
+$username\
+[](fg:prev_bg bg:#0087ff)\
+$directory\
+$git_branch\
+$git_status\
+[](fg:prev_bg)\
+$line_break\
+$character"""
+
+[username]
+show_always = true
+style_user = "bg:#44c93a fg:#111111 bold"
+style_root = "bg:#e74c3c fg:#ffffff bold"
+format = "[](fg:#44c93a)[ $user ]($style)"
+
+[directory]
+style = "bg:#0087ff fg:#ffffff bold"
+format = "[ $path ]($style)"
+truncation_length = 4
+truncate_to_repo = false
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = ""
+style = "bg:#9b59b6 fg:#ffffff bold"
+format = "[](fg:#0087ff bg:#9b59b6)[ $symbol $branch ]($style)"
+
+[git_status]
+style = "bg:#9b59b6 fg:#ffffff bold"
+format = "([$all_status$ahead_behind ]($style))"
+modified = "*"
+untracked = "*"
+
+[line_break]
+disabled = false
+
+[character]
+success_symbol = "[╰─$](bold #44c93a)"
+error_symbol = "[╰─$](bold #e74c3c)"
